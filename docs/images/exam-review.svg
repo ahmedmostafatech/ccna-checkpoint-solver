@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#14243a"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="72" y="82" fill="#e8f0ff" font-size="38px" font-family="Segoe UI,Arial,sans-serif" font-weight="700" text-anchor="start">Manual review checkpoint</text>
+<text x="72" y="122" fill="#9fb2cc" font-size="21px" font-family="Segoe UI,Arial,sans-serif" font-weight="400" text-anchor="start">Illustration only — no account or exam data is included.</text>
+<rect x="72" y="170" width="1456" height="600" rx="20" fill="#f5f8fc"/>
+<rect x="72" y="170" width="1456" height="64" rx="20" fill="#dbe7f5"/><rect x="72" y="214" width="1456" height="20" fill="#dbe7f5"/>
+<circle cx="110" cy="202" r="9" fill="#ef6c6c"/><circle cx="138" cy="202" r="9" fill="#f5c451"/><circle cx="166" cy="202" r="9" fill="#69c98c"/>
+<text x="215" y="211" fill="#32506f" font-size="18px" font-family="Segoe UI,Arial,sans-serif" font-weight="600" text-anchor="start">NetAcad  ›  Checkpoint Exam  ›  Question 18</text>
+<rect x="116" y="278" width="1368" height="415" rx="12" fill="#ffffff" stroke="#cbd8e6"/>
+<text x="160" y="330" fill="#1d3650" font-size="22px" font-family="Segoe UI,Arial,sans-serif" font-weight="700" text-anchor="start">Question 18 of 33</text>
+<text x="160" y="378" fill="#1d3650" font-size="25px" font-family="Segoe UI,Arial,sans-serif" font-weight="600" text-anchor="start">Which statement describes the displayed network topology?</text>
+<rect x="160" y="412" width="420" height="190" rx="10" fill="#e7eef7" stroke="#bfd0e2"/><circle cx="370" cy="506" r="46" fill="#6ea8fe"/><circle cx="270" cy="506" r="24" fill="#63e6be"/><circle cx="470" cy="506" r="24" fill="#ffc857"/><path d="M294 506 H324 M416 506 H446" stroke="#32506f" stroke-width="5"/>
+<text x="650" y="446" fill="#32506f" font-size="22px" font-family="Segoe UI,Arial,sans-serif" font-weight="700" text-anchor="start">Image / drag-and-drop question</text>
+<text x="650" y="484" fill="#536b83" font-size="19px" font-family="Segoe UI,Arial,sans-serif" font-weight="400" text-anchor="start">The solver records the prompt and pauses</text>
+<text x="650" y="516" fill="#536b83" font-size="19px" font-family="Segoe UI,Arial,sans-serif" font-weight="400" text-anchor="start">for a human to complete the interaction.</text>
+<rect x="650" y="554" width="250" height="52" rx="8" fill="#eaf1f8" stroke="#b6c9dc"/><text x="775" y="588" text-anchor="middle" fill="#32506f" font-size="19px" font-family="Segoe UI,Arial" font-weight="700">Skip Question</text>
+<rect x="1190" y="554" width="200" height="52" rx="8" fill="#1e7d65"/><text x="1290" y="588" text-anchor="middle" fill="#ffffff" font-size="19px" font-family="Segoe UI,Arial" font-weight="700">Submit</text>
+<rect x="116" y="730" width="1368" height="28" rx="14" fill="#dbe7f5"/><rect x="116" y="730" width="352" height="28" rx="14" fill="#48d6c6"/>
+<text x="72" y="840" fill="#9fb2cc" font-size="19px" font-family="Segoe UI,Arial,sans-serif" font-weight="500" text-anchor="start">Complete manual questions, then review the final Submit Page.</text>
+</svg>

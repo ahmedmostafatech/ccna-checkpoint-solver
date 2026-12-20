@@ -1,0 +1,1111 @@
+{
+  "exam": "modules_10_13",
+  "source": "answers.backup.json",
+  "audited_at": "2026-12-19T23:33:47.601616+00:00",
+  "question_count": 81,
+  "numbering_note": "81 records are numbered 1-62 and 64-82; number 63 is absent in source numbering.",
+  "source_note": "build_answers.py points to a mojibake/nonexistent local path; coverage says remote live fetch complete 81/81.",
+  "records": [
+    {
+      "id": "modules_10_13-1",
+      "number": 1,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which Layer 2 attack will result in legitimate users not getting valid IP addresses?",
+      "answer": [
+        "DHCP starvation"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-2",
+      "number": 2,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What mitigation plan is best for thwarting a DoS attack that is creating a MAC address table overflow?",
+      "answer": [
+        "Enable port security."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-3",
+      "number": 3,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which three Cisco products focus on endpoint security solutions? (Choose three.)",
+      "answer": [
+        "Web Security Appliance",
+        "Email Security Appliance",
+        "NAC Appliance"
+      ],
+      "choice_count": 6,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-4",
+      "number": 4,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "True or False? In the 802.1X standard, the client attempting to access the network is referred to as the supplicant.",
+      "answer": [
+        "true"
+      ],
+      "choice_count": 2,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-5",
+      "number": 5,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which authentication method stores usernames and passwords in the router and is ideal for small networks?",
+      "answer": [
+        "local AAA"
+      ],
+      "choice_count": 6,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-6",
+      "number": 6,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What represents a best practice concerning discovery protocols such as CDP and LLDP on network devices?",
+      "answer": [
+        "Disable both protocols on all interfaces where they are not required."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-7",
+      "number": 7,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which protocol should be used to mitigate the vulnerability of using Telnet to remotely manage network devices?",
+      "answer": [
+        "SSH"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-8",
+      "number": 8,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which statement describes the behavior of a switch when the MAC address table is full?",
+      "answer": [
+        "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-9",
+      "number": 9,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What device is considered a supplicant during the 802.1X authentication process?",
+      "answer": [
+        "the client that is requesting authentication"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-10",
+      "number": 10,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Refer to the exhibit. Port Fa0/2 has already been configured appropriately. The IP phone and PC work properly. Which switch configuration would be most appropriate for port Fa0/2 if the network administrator has the following goals? No one is allowed to disconnect the IP phone or the PC and connect some other wired device. If a different device is connected, port Fa0/2 is shut down. The switch should automatically detect the MAC address of the IP phone and the PC and add those addresses to the running configuration.",
+      "answer": [
+        "SWA(config-if)# switchport port-security SWA(config-if)# switchport port-security maximum 2 SWA(config-if)# switchport port-security mac-address sticky"
+      ],
+      "choice_count": 4,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-11",
+      "number": 11,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Refer to the exhibit. Port security has been configured on the Fa 0/12 interface of switch S1. What action will occur when PC1 is attached to switch S1 with the applied configuration?",
+      "answer": [
+        "Frames from PC1 will cause the interface to shut down immediately, and a log entry will be made."
+      ],
+      "choice_count": 6,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-12",
+      "number": 12,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of VLAN-hopping attack may be prevented by designating an unused VLAN as the native VLAN?",
+      "answer": [
+        "VLAN double-tagging"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-13",
+      "number": 13,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator is configuring DAI on a switch with the command ip arp inspection validate src-mac. What is the purpose of this configuration command?",
+      "answer": [
+        "It checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-14",
+      "number": 14,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which two commands can be used to enable BPDU guard on a switch? (Choose two.)",
+      "answer": [
+        "S1(config)# spanning-tree portfast bpduguard default",
+        "S1(config-if)# spanning-tree bpduguard enable"
+      ],
+      "choice_count": 5,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-15",
+      "number": 15,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "As part of the new security policy, all switches on the network are configured to automatically learn MAC addresses for each port. All running configurations are saved at the start and close of every business day. A severe thunderstorm causes an extended power outage several hours after the close of business. When the switches are brought back online, the dynamically learned MAC addresses are retained. Which port security configuration enabled this?",
+      "answer": [
+        "sticky secure MAC addresses"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-16",
+      "number": 16,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of management frame may regularly be broadcast by an AP?",
+      "answer": [
+        "beacon"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-17",
+      "number": 17,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What are the two methods that are used by a wireless NIC to discover an AP? (Choose two.)",
+      "answer": [
+        "receiving a broadcast beacon frame",
+        "transmitting a probe request"
+      ],
+      "choice_count": 5,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-18",
+      "number": 18,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A technician is configuring the channel on a wireless router to either 1, 6, or 11. What is the purpose of adjusting the channel?",
+      "answer": [
+        "to avoid interference from nearby wireless devices"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-19",
+      "number": 19,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "While attending a conference, participants are using laptops for network connectivity. When a guest speaker attempts to connect to the network, the laptop fails to display any available wireless networks. The access point must be operating in which mode?",
+      "answer": [
+        "active"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-20",
+      "number": 20,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator is required to upgrade wireless access to end users in a building. To provide data rates up to 1.3 Gb/s and still be backward compatible with older devices, which wireless standard should be implemented?",
+      "answer": [
+        "802.11ac"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-21",
+      "number": 21,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A technician is about to install and configure a wireless network at a small branch office. What is the first security measure the technician should apply immediately upon powering up the wireless router?",
+      "answer": [
+        "Change the default user-name and password of the wireless router."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-22",
+      "number": 22,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "On a Cisco 3504 WLC dashboard, which option provides access to the full menu of features?",
+      "answer": [
+        "Advanced"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-23",
+      "number": 23,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which step is required before creating a new WLAN on a Cisco 3500 series WLC?",
+      "answer": [
+        "Create a new VLAN interface."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-24",
+      "number": 24,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network engineer is troubleshooting a newly deployed wireless network that is using the latest 802.11 standards. When users access high bandwidth services such as streaming video, the wireless network performance is poor. To improve performance the network engineer decides to configure a 5 Ghz frequency band SSID and train users to use that SSID for streaming media services. Why might this solution improve the wireless network performance for that type of service?",
+      "answer": [
+        "The 5 GHz band has more channels and is less crowded than the 2.4 GHz band, which makes it more suited to streaming multimedia."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-25",
+      "number": 25,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator is configuring a RADIUS server connection on a Cisco 3500 series WLC. The configuration requires a shared secret password. What is the purpose for the shared secret password?",
+      "answer": [
+        "It is used to encrypt the messages between the WLC and the RADIUS server."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-26",
+      "number": 26,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which three parameters would need to be changed if best practices are being implemented for a home wireless AP? (Choose three.)",
+      "answer": [
+        "wireless network password",
+        "AP password",
+        "SSID"
+      ],
+      "choice_count": 6,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-27",
+      "number": 27,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol is based upon usernames and passwords?",
+      "answer": [
+        "authentication"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-28",
+      "number": 28,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network is based on the 802.11 standard and a 2.4-GHz or 5-GHz radio frequency?",
+      "answer": [
+        "wireless local-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-29",
+      "number": 29,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which two Cisco solutions help prevent DHCP starvation attacks? (Choose two.)",
+      "answer": [
+        "DHCP Snooping",
+        "Port Security"
+      ],
+      "choice_count": 5,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-30",
+      "number": 30,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What are three techniques for mitigating VLAN attacks? (Choose three.)",
+      "answer": [
+        "Enable trunking manually.",
+        "Disable DTP.",
+        "Set the native VLAN to an unused VLAN."
+      ],
+      "choice_count": 6,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-31",
+      "number": 31,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Refer to the exhibit. What can be determined about port security from the information that is shown?",
+      "answer": [
+        "The port violation mode is the default for any port that has port security enabled."
+      ],
+      "choice_count": 4,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-32",
+      "number": 32,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator of a college is configuring the WLAN user authentication process. Wireless users are required to enter username and password credentials that will be verified by a server. Which server would provide such service?",
+      "answer": [
+        "RADIUS"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-33",
+      "number": 33,
+      "type": "drag_and_drop_ordering",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A technician is troubleshooting a slow WLAN that consists of 802.11b and 802.11g devices. A new 802.11n/ac dual-band router has been deployed on the network to replace the old 802.11g router. What can the technician do to address the slow wireless speed?",
+      "answer": [
+        "Split the wireless traffic between the 802.11n 2.4 GHz band and the 5 GHz band."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-34",
+      "number": 34,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "The company handbook states that employees cannot have microwave ovens in their offices. Instead, all employees must use the microwave ovens located in the employee cafeteria. What wireless security risk is the company trying to avoid?",
+      "answer": [
+        "accidental interference"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-35",
+      "number": 35,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What is the function provided by CAPWAP protocol in a corporate wireless network?",
+      "answer": [
+        "CAPWAP provides the encapsulation and forwarding of wireless user traffic between an access point and a wireless LAN controller."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-36",
+      "number": 36,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question. Which event will take place if there is a port security violation on switch S1 interface Fa0/1?",
+      "answer": [
+        "Packets with unknown source addresses will be dropped."
+      ],
+      "choice_count": 4,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-37",
+      "number": 37,
+      "type": "matching",
+      "status": "unresolved_matching_key_missing",
+      "confidence": "high",
+      "prompt": "Match each functional component of AAA with its description. (Not all options are used.) Authorization Determines what resources users can access or the operations they are allowed to perform Authentication Proves that users are who they say they are Accounting Records what users do and what they access",
+      "answer": [],
+      "choice_count": 0,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-38",
+      "number": 38,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What are two protocols that are used by AAA to authenticate users against a central database of usernames and password? (Choose two.)",
+      "answer": [
+        "TACACS+",
+        "RADIUS"
+      ],
+      "choice_count": 6,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-39",
+      "number": 39,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What is the result of a DHCP starvation attack?",
+      "answer": [
+        "Legitimate clients are unable to lease IP addresses."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-40",
+      "number": 40,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which feature or configuration on a switch makes it vulnerable to VLAN double-tagging attacks?",
+      "answer": [
+        "the native VLAN of the trunking port being the same as a user VLAN"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-41",
+      "number": 41,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which component of AAA allows an administrator to track individuals who access network resources and any changes that are made to those resources?",
+      "answer": [
+        "accounting"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-42",
+      "number": 42,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Refer to the exhibit. PC1 and PC2 should be able to obtain IP address assignments from the DHCP server. How many ports among switches should be assigned as trusted ports as part of the DHCP snooping configuration?",
+      "answer": [
+        "7"
+      ],
+      "choice_count": 4,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-43",
+      "number": 43,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "An IT security specialist enables port security on a switch port of a Cisco switch. What is the default violation mode in use until the switch port is configured to use a different violation mode?",
+      "answer": [
+        "shutdown"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-44",
+      "number": 44,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A laptop cannot connect to a wireless access point. Which two troubleshooting steps should be taken first? (Choose two.)",
+      "answer": [
+        "Ensure that the wireless NIC is enabled.",
+        "Ensure that the wireless SSID is chosen."
+      ],
+      "choice_count": 5,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-45",
+      "number": 45,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What is an advantage of SSID cloaking?",
+      "answer": [
+        "Clients will have to manually identify the SSID to connect to the network."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-46",
+      "number": 46,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What is a wireless security mode that requires a RADIUS server to authenticate wireless users?",
+      "answer": [
+        "enterprise"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-47",
+      "number": 47,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A company has recently implemented an 802.11n wireless network. Some users are complaining that the wireless network is too slow. Which solution is the best method to enhance the performance of the wireless network?",
+      "answer": [
+        "Split the traffic between the 2.4 GHz and 5 GHz frequency bands."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-48",
+      "number": 48,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which protocol can be used to monitor the network?",
+      "answer": [
+        "SNMP"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-49",
+      "number": 49,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator deploys a wireless router in a small law firm. Employee laptops join the WLAN and receive IP addresses in the 10.0.10.0/24 network. Which service is used on the wireless router to allow the employee laptops to access the internet?",
+      "answer": [
+        "NAT"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-50",
+      "number": 50,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which service can be used on a wireless router to prioritize network traffic among different types of applications so that voice and video data are prioritized over email and web data?",
+      "answer": [
+        "QoS"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-51",
+      "number": 51,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol is based on device roles of supplicant, authenticator, and authentication server?",
+      "answer": [
+        "802.1X"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-52",
+      "number": 52,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network is suitable for national and global communications?",
+      "answer": [
+        "wireless wide-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-53",
+      "number": 53,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which feature on a switch makes it vulnerable to VLAN hopping attacks?",
+      "answer": [
+        "the automatic trunking port feature enabled for all ports by default"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-54",
+      "number": 54,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which component of AAA is used to determine which resources a user can access and which operations the user is allowed to perform?",
+      "answer": [
+        "authorization"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-55",
+      "number": 55,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Refer to the exhibit. The Fa0/2 interface on switch S1 has been configured with the switchport port-security mac-address 0023.189d.6456 command and a workstation has been connected. What could be the reason that the Fa0/2 interface is shutdown?",
+      "answer": [
+        "The MAC address of PC1 that connects to the Fa0/2 interface is not the configured MAC address."
+      ],
+      "choice_count": 4,
+      "has_image": true
+    },
+    {
+      "id": "modules_10_13-56",
+      "number": 56,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator enters the following commands on the switch SW1. SW1(config)# interface range fa0/5 - 10 SW1(config-if)# ip dhcp snooping limit rate 6 What is the effect after these commands are entered?",
+      "answer": [
+        "FastEthernet ports 5 through 10 can receive up to 6 DHCP discovery messages per second."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-57",
+      "number": 57,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator is configuring port security on a Cisco switch. The company security policy specifies that when a violation occurs, packets with unknown source addresses should be dropped and no notification should be sent. Which violation mode should be configured on the interfaces?",
+      "answer": [
+        "protect"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-58",
+      "number": 58,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator is working to improve WLAN performance on a dual-band wireless router. What is a simple way to achieve a split-the-traffic result?",
+      "answer": [
+        "Make sure that different SSIDs are used for the 2.4 GHz and 5 GHz bands."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-59",
+      "number": 59,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol controls what users can do on the network?",
+      "answer": [
+        "authorization"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-60",
+      "number": 60,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network is suitable for providing wireless access to a city or district?",
+      "answer": [
+        "wireless metropolitan-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-61",
+      "number": 61,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "On a Cisco 3504 WLC Summary page ( Advanced > Summary ), which tab allows a network administrator to access and configure a WLAN for a specific security option such as WPA2?",
+      "answer": [
+        "WLANs"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-62",
+      "number": 62,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What type of wireless antenna is best suited for providing coverage in large open spaces, such as hallways or large conference rooms?",
+      "answer": [
+        "omnidirectional"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-64",
+      "number": 64,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What security benefit is gained from enabling BPDU guard on PortFast enabled interfaces?",
+      "answer": [
+        "preventing rogue switches from being added to the network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-65",
+      "number": 65,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol logs EXEC and configuration commands configured by a user?",
+      "answer": [
+        "accounting"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-66",
+      "number": 66,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network uses transmitters to provide coverage over an extensive geographic area?",
+      "answer": [
+        "wireless wide-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-67",
+      "number": 67,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol controls who is permitted to access a network?",
+      "answer": [
+        "authentication"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-68",
+      "number": 68,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "What two IEEE 802.11 wireless standards operate only in the 5 GHz range? (Choose two.)",
+      "answer": [
+        "802.11ac",
+        "802.11a"
+      ],
+      "choice_count": 6,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-69",
+      "number": 69,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network uses low powered transmitters for a short-range network, usually 20 to 30 ft. (6 to 9 meters)?",
+      "answer": [
+        "wireless personal-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-70",
+      "number": 70,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which wireless network topology would be used by network engineers to provide a wireless network for an entire college building?",
+      "answer": [
+        "infrastructure"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-71",
+      "number": 71,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network uses transmitters to provide wireless service over a large urban region?",
+      "answer": [
+        "wireless metropolitan-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-72",
+      "number": 72,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network is suitable for use in a home or office?",
+      "answer": [
+        "wireless local-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-73",
+      "number": 73,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol indicates success or failure of a client-requested service with a PASS or FAIL message?",
+      "answer": [
+        "authorization"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-74",
+      "number": 74,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network often makes use of devices mounted on buildings?",
+      "answer": [
+        "wireless metropolitan-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-75",
+      "number": 75,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A network administrator is configuring DAI on a switch with the command ip arp inspection validate src-mac. What is the purpose of this configuration command?",
+      "answer": [
+        "It checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body."
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-76",
+      "number": 76,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol collects and reports usage data?",
+      "answer": [
+        "accounting"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-77",
+      "number": 77,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network uses transmitters to cover a medium-sized network, usually up to 300 feet (91.4 meters)?",
+      "answer": [
+        "wireless local-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-78",
+      "number": 78,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol audits what users actions are performed on the network?",
+      "answer": [
+        "Accounting"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-79",
+      "number": 79,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which type of wireless network commonly uses Bluetooth or ZigBee devices?",
+      "answer": [
+        "wireless personal-area network"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-80",
+      "number": 80,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol is implemented either locally or as a server-based solution?",
+      "answer": [
+        "authentication"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-81",
+      "number": 81,
+      "type": "multiple_choice_multi",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "A technician is troubleshooting a slow WLAN and decides to use the split-the-traffic approach. Which two parameters would have to be configured to do this? (Choose two.)",
+      "answer": [
+        "Configure the 5 GHz band for streaming multimedia and time sensitive traffic.",
+        "Configure the 2.4 GHz band for basic internet traffic that is not time sensitive."
+      ],
+      "choice_count": 5,
+      "has_image": false
+    },
+    {
+      "id": "modules_10_13-82",
+      "number": 82,
+      "type": "multiple_choice_single",
+      "status": "verified_key_present",
+      "confidence": "high",
+      "prompt": "Which access control component, implementation, or protocol restricts LAN access through publicly accessible switch ports?",
+      "answer": [
+        "802.1X"
+      ],
+      "choice_count": 4,
+      "has_image": false
+    }
+  ],
+  "corrections": [
+    {
+      "id": "modules_10_13-37",
+      "changes": {
+        "matching_map": {
+          "Authorization": "Determines what resources users can access or the operations they are allowed to perform",
+          "Authentication": "Proves that users are who they say they are",
+          "Accounting": "Records what users do and what they access"
+        },
+        "answer_text": [
+          "Authorization -> Determines what resources users can access or the operations they are allowed to perform",
+          "Authentication -> Proves that users are who they say they are",
+          "Accounting -> Records what users do and what they access"
+        ]
+      },
+      "old_answer": [],
+      "new_answer": [
+        "Authorization -> Determines what resources users can access or the operations they are allowed to perform",
+        "Authentication -> Proves that users are who they say they are",
+        "Accounting -> Records what users do and what they access"
+      ],
+      "reason": "Prompt embeds canonical AAA definitions; mapping is direct and high confidence.",
+      "evidence": [
+        "answers.backup.json:modules_10_13-37",
+        "https://www.cisco.com/c/en/us/support/docs/security-vpn/remote-authentication-dial-user-service-radius/13838-10.html"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "modules_10_13-37",
+      "number": 37,
+      "prompt": "Match each functional component of AAA with its description. (Not all options are used.) Authorization Determines what resources users can access or the operations they are allowed to perform Authentication Proves that users are who they say they are Accounting Records what users do and what they access",
+      "reason": "Matching item has no extracted answer key; needs live DOM/image interaction."
+    }
+  ]
+}

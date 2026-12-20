@@ -1,0 +1,53 @@
+﻿# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime output and local backups
+*.log
+unmatched.json
+runtime/*.json
+runtime/*.log
+answers.backup.json
+audits/answers.backup.json
+
+# Browser debugging profiles and session artifacts
+C:/temp/chrome_debug/
+chrome_debug/
+**/chrome_debug/
+*.har
+*.crdownload
+*.session
+*.cookies
+*.secrets
+.env
+.env.*
+
+# Local browser/debug dumps
+.audit_images/
+scripts/debug/*.html
+
+# Unreviewed raw captures and local document validation output
+audits/images/
+docs/_verify/
+docs/_pdf_check/
+docs/_guide_render.html
+sources/*.html
+
+# Credentials and browser state (defense in depth)
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+storage_state*.json
+*storage-state*.json
+**/User Data/
+**/Default/Cookies*
+**/Default/Login Data*
+.auth/
+playwright/.auth/
+**/Local State
+**/Sessions/
+**/Network/Cookies*
+cookies*.json

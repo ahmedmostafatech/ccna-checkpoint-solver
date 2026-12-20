@@ -1,0 +1,820 @@
+{
+  "exam": "modules_14_16",
+  "question_count": 63,
+  "source_url": "https://itexamanswers.net/ccna-2-v7-modules-14-16-routing-concepts-and-configuration-exam-answers.html",
+  "source_fetch": "remote14.html fetched 200",
+  "questions": [
+    {
+      "id": "modules_14_16-1",
+      "number": 1,
+      "status": "verified_source_match",
+      "prompt_snippet": "Which feature on a Cisco router permits the forwarding of traffic for which there is no specific route?",
+      "stored_answers": [
+        "gateway of last resort"
+      ],
+      "source_answers": [
+        "gateway of last resort"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-2",
+      "number": 2,
+      "status": "verified_source_match",
+      "prompt_snippet": "Which three advantages are provided by static routing? (Choose three.)",
+      "stored_answers": [
+        "Static routing does not advertise over the network, thus providing better security.",
+        "Static routing typically uses less network bandwidth and fewer CPU operations than dynamic routing does.",
+        "The path a static route uses to send data is known."
+      ],
+      "source_answers": [
+        "Static routing does not advertise over the network, thus providing better security.",
+        "Static routing typically uses less network bandwidth and fewer CPU operations than dynamic routing does.",
+        "The path a static route uses to send data is known."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-3",
+      "number": 3,
+      "status": "verified_source_match",
+      "prompt_snippet": "What are two functions of dynamic routing protocols? (Choose two.)",
+      "stored_answers": [
+        "to maintain routing tables",
+        "to discover the network"
+      ],
+      "source_answers": [
+        "to maintain routing tables",
+        "to discover the network"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-4",
+      "number": 4,
+      "status": "verified_source_match",
+      "prompt_snippet": "What is an advantage of using dynamic routing protocols instead of static routing?",
+      "stored_answers": [
+        "ability to actively search for new routes if the current path becomes unavailable"
+      ],
+      "source_answers": [
+        "ability to actively search for new routes if the current path becomes unavailable"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-5",
+      "number": 5,
+      "status": "verified_source_match",
+      "prompt_snippet": "What happens to a static route entry in a routing table when the outgoing interface associated with that route goes into the down state?",
+      "stored_answers": [
+        "The static route is removed from the routing table."
+      ],
+      "source_answers": [
+        "The static route is removed from the routing table."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-6",
+      "number": 6,
+      "status": "verified_source_match",
+      "prompt_snippet": "What is a characteristic of a static route that matches all packets?",
+      "stored_answers": [
+        "It identifies the gateway IP address to which the router sends all IP packets for which it does not have a learned or static route."
+      ],
+      "source_answers": [
+        "It identifies the gateway IP address to which the router sends all IP packets for which it does not have a learned or static route."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-7",
+      "number": 7,
+      "status": "verified_source_match",
+      "prompt_snippet": "When would it be more beneficial to use a dynamic routing protocol instead of static routing?",
+      "stored_answers": [
+        "on a network where there is a lot of topology changes"
+      ],
+      "source_answers": [
+        "on a network where there is a lot of topology changes"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-8",
+      "number": 8,
+      "status": "verified_source_match",
+      "prompt_snippet": "Which route would be used to forward a packet with a source IP address of 192.168.10.1 and a destination IP address of 10.1.1.1?",
+      "stored_answers": [
+        "O 10.1.1.0/24 [110/65] via 192.168.200.2, 00:01:20, Serial0/1/0"
+      ],
+      "source_answers": [
+        "O 10.1.1.0/24 [110/65] via 192.168.200.2, 00:01:20, Serial0/1/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-9",
+      "number": 9,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. What is the administrative distance value of the route for router R1 to reach the destination IPv6 address of 2001:DB8:CAFE:4::A?",
+      "stored_answers": [
+        "120"
+      ],
+      "source_answers": [
+        "120"
+      ]
+    },
+    {
+      "id": "modules_14_16-10",
+      "number": 10,
+      "status": "verified_source_match",
+      "prompt_snippet": "Which value in a routing table represents trustworthiness and is used by the router to determine which route to install into the routing table when there are multiple routes toward",
+      "stored_answers": [
+        "administrative distance"
+      ],
+      "source_answers": [
+        "administrative distance"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-12",
+      "number": 12,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the graphic. Which command would be used on router A to configure a static route to direct traffic from LAN A that is destined for LAN C?",
+      "stored_answers": [
+        "A(config)# ip route 192.168.4.0 255.255.255.0 192.168.3.2"
+      ],
+      "source_answers": [
+        "A(config)# ip route 192.168.4.0 255.255.255.0 192.168.3.2"
+      ]
+    },
+    {
+      "id": "modules_14_16-13",
+      "number": 13,
+      "status": "verified_source_match",
+      "prompt_snippet": "On which two routers would a default static route be configured? (Choose two.)",
+      "stored_answers": [
+        "stub router connection to the rest of the corporate or campus network",
+        "edge router connection to the ISP"
+      ],
+      "source_answers": [
+        "stub router connection to the rest of the corporate or campus network",
+        "edge router connection to the ISP"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-14",
+      "number": 14,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. This network has two connections to the ISP, one via router C and one via router B. The serial link between router A and router C supports EIGRP and is the pr",
+      "stored_answers": [
+        "Create a fully specified static route pointing to Fa0/0 with an AD of 95."
+      ],
+      "source_answers": [
+        "Create a fully specified static route pointing to Fa0/0 with an AD of 95."
+      ]
+    },
+    {
+      "id": "modules_14_16-15",
+      "number": 15,
+      "status": "verified_source_match",
+      "prompt_snippet": "What is a characteristic of a floating static route?",
+      "stored_answers": [
+        "It is configured with a higher administrative distance than the original dynamic routing protocol has."
+      ],
+      "source_answers": [
+        "It is configured with a higher administrative distance than the original dynamic routing protocol has."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-16",
+      "number": 16,
+      "status": "verified_source_match",
+      "prompt_snippet": "What network prefix and prefix-length combination is used to create a default static route that will match any IPv6 destination?",
+      "stored_answers": [
+        "::/0"
+      ],
+      "source_answers": [
+        "::/0"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-17",
+      "number": 17,
+      "status": "verified_source_match",
+      "prompt_snippet": "Consider the following command: ip route 192.168.10.0 255.255.255.0 10.10.10.2 5 What does the 5 at the end of the command signify?",
+      "stored_answers": [
+        "administrative distance"
+      ],
+      "source_answers": [
+        "administrative distance"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-18",
+      "number": 18,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. The routing table for R2 is as follows: Gateway of last resort is not set 10.0.0.0/30 is subnetted, 2 subnets C 10.0.0.0 is directly connected, Serial0/0/0 C ",
+      "stored_answers": [
+        "send the packet out interface Serial0/0/1"
+      ],
+      "source_answers": [
+        "send the packet out interface Serial0/0/1"
+      ]
+    },
+    {
+      "id": "modules_14_16-19",
+      "number": 19,
+      "status": "verified_source_match",
+      "prompt_snippet": "An administrator issues the ipv6 route 2001:db8:acad:1::/32 gigabitethernet0/0 2001:db8:acad:6::1 100 command on a router. What administrative distance is assigned to this route?",
+      "stored_answers": [
+        "100"
+      ],
+      "source_answers": [
+        "100"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-20",
+      "number": 20,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. Which default static route command would allow R1 to potentially reach all unknown networks on the Internet?",
+      "stored_answers": [
+        "R1(config)# ipv6 route ::/0 G0/1 fe80::2"
+      ],
+      "source_answers": [
+        "R1(config)# ipv6 route ::/0 G0/1 fe80::2"
+      ]
+    },
+    {
+      "id": "modules_14_16-21",
+      "number": 21,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. The network engineer for the company that is shown wants to use the primary ISP connection for all external connectivity. The backup ISP connection is used on",
+      "stored_answers": [
+        "ip route 0.0.0.0 0.0.0.0 s0/0/0 ip route 0.0.0.0 0.0.0.0 s0/1/0 10"
+      ],
+      "source_answers": [
+        "ip route 0.0.0.0 0.0.0.0 s0/0/0 ip route 0.0.0.0 0.0.0.0 s0/1/0 10"
+      ]
+    },
+    {
+      "id": "modules_14_16-22",
+      "number": 22,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. Which set of commands will configure static routes that will allow the Park and the Alta routers to a) forward packets to each LAN and b) direct all other tra",
+      "stored_answers": [
+        "Park(config)# ip route 0.0.0.0 0.0.0.0 192.168.14.1 Alta(config)# ip route 10.0.234.0 255.255.255.0 192.168.14.2 Alta(config)# ip route 0.0.0.0 0.0.0.0 s0/0/0"
+      ],
+      "source_answers": [
+        "Park(config)# ip route 0.0.0.0 0.0.0.0 192.168.14.1 Alta(config)# ip route 10.0.234.0 255.255.255.0 192.168.14.2 Alta(config)# ip route 0.0.0.0 0.0.0.0 s0/0/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-23",
+      "number": 23,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. The small company shown uses static routing. Users on the R2 LAN have reported a problem with connectivity. What is the issue?",
+      "stored_answers": [
+        "R1 needs a static route to the R2 LAN."
+      ],
+      "source_answers": [
+        "R1 needs a static route to the R2 LAN."
+      ]
+    },
+    {
+      "id": "modules_14_16-24",
+      "number": 24,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. An administrator is attempting to install an IPv6 static route on router R1 to reach the network attached to router R2. After the static route command is ente",
+      "stored_answers": [
+        "The interface is incorrect."
+      ],
+      "source_answers": [
+        "The interface is incorrect."
+      ]
+    },
+    {
+      "id": "modules_14_16-25",
+      "number": 25,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. How was the host route 2001:DB8:CAFE:4::1/128 installed in the routing table?",
+      "stored_answers": [
+        "The route was manually entered by an administrator."
+      ],
+      "source_answers": [
+        "The route was manually entered by an administrator."
+      ]
+    },
+    {
+      "id": "modules_14_16-26",
+      "number": 26,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. HostA is attempting to contact ServerB. Which two statements correctly describe the addressing that HostA will generate in the process? (Choose two.)",
+      "stored_answers": [
+        "A packet with the destination IP address of ServerB.",
+        "A frame with the destination MAC address of RouterA."
+      ],
+      "source_answers": [
+        "A packet with the destination IP address of ServerB.",
+        "A frame with the destination MAC address of RouterA."
+      ]
+    },
+    {
+      "id": "modules_14_16-27",
+      "number": 27,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. A ping from R1 to 10.1.1.2 is successful, but a ping from R1 to any address in the 192.168.2.0 network fails. What is the cause of this problem?",
+      "stored_answers": [
+        "The static route for 192.168.2.0 is incorrectly configured."
+      ],
+      "source_answers": [
+        "The static route for 192.168.2.0 is incorrectly configured."
+      ]
+    },
+    {
+      "id": "modules_14_16-28",
+      "number": 28,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. An administrator is attempting to install a default static route on router R1 to reach the Site B network on router R2. After entering the static route comman",
+      "stored_answers": [
+        "The next hop address is incorrect."
+      ],
+      "source_answers": [
+        "The next hop address is incorrect."
+      ]
+    },
+    {
+      "id": "modules_14_16-29",
+      "number": 29,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. The Branch Router has an OSPF neighbor relationship with the HQ router over the 198.51.0.4/30 network. The 198.51.0.8/30 network link should serve as a backup",
+      "stored_answers": [
+        "Change the administrative distance to 120."
+      ],
+      "source_answers": [
+        "Change the administrative distance to 120."
+      ]
+    },
+    {
+      "id": "modules_14_16-30",
+      "number": 30,
+      "status": "verified_source_match",
+      "prompt_snippet": "What characteristic completes the following statement? When an IPv6 static route is configured, the next-hop address can be ......",
+      "stored_answers": [
+        "an IPv6 link-local address on the adjacent router."
+      ],
+      "source_answers": [
+        "an IPv6 link-local address on the adjacent router."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-31",
+      "number": 31,
+      "status": "verified_source_match",
+      "prompt_snippet": "Gateway of last resort is not set. 172.19.115.0/26 is variously subnetted, 7 subnets, 3 masks O 172.19.115.0/26 [110/10] via 172.19.39.1, 00:00:24, Serial0/0/0 O 172.19.115.64/26 [",
+      "stored_answers": [
+        "GigabitEthernet0/0"
+      ],
+      "source_answers": [
+        "GigabitEthernet0/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-32",
+      "number": 32,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. What routing solution will allow both PC A and PC B to access the Internet with the minimum amount of router CPU and network bandwidth utilization?",
+      "stored_answers": [
+        "Configure a static default route from R1 to Edge, a default route from Edge to the Internet, and a static route from Edge to R1."
+      ],
+      "source_answers": [
+        "Configure a static default route from R1 to Edge, a default route from Edge to the Internet, and a static route from Edge to R1."
+      ]
+    },
+    {
+      "id": "modules_14_16-33",
+      "number": 33,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. What would happen after the IT administrator enters the new static route?",
+      "stored_answers": [
+        "The 172.16.1.0 route learned from RIP would be replaced with the 172.16.1.0 static route."
+      ],
+      "source_answers": [
+        "The 172.16.1.0 route learned from RIP would be replaced with the 172.16.1.0 static route."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-34",
+      "number": 34,
+      "status": "verified_source_match",
+      "prompt_snippet": "What two pieces of information are needed in a fully specified static route to eliminate recursive lookups? (Choose two.)",
+      "stored_answers": [
+        "the interface ID exit interface",
+        "the IP address of the next-hop neighbor"
+      ],
+      "source_answers": [
+        "the interface ID exit interface",
+        "the IP address of the next-hop neighbor"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-35",
+      "number": 35,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. Which command will properly configure an IPv6 static route on R2 that will allow traffic from PC2 to reach PC1 without any recursive lookups by router R2?",
+      "stored_answers": [
+        "R2(config)# ipv6 route 2001:db8:10:12::/64 S0/0/0"
+      ],
+      "source_answers": [
+        "R2(config)# ipv6 route 2001:db8:10:12::/64 S0/0/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-36",
+      "number": 36,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. Which static route would an IT technician enter to create a backup route to the 172.16.1.0 network that is only used if the primary RIP learned route fails?",
+      "stored_answers": [
+        "ip route 172.16.1.0 255.255.255.0 s0/0/0 121"
+      ],
+      "source_answers": [
+        "ip route 172.16.1.0 255.255.255.0 s0/0/0 121"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-37",
+      "number": 37,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question. A user reports that PC0 cannot visit the web server www.server.com. Troubleshoot ",
+      "stored_answers": [
+        "Routing between HQ and Branch is configured incorrectly."
+      ],
+      "source_answers": [
+        "Routing between HQ and Branch is configured incorrectly."
+      ]
+    },
+    {
+      "id": "modules_14_16-38",
+      "number": 38,
+      "status": "unresolved_matching_parser_missing",
+      "prompt_snippet": "Match the routing table entry to the corresponding function. (Not all options are used.)",
+      "stored_answers": [],
+      "source_answers": []
+    },
+    {
+      "id": "modules_14_16-39",
+      "number": 39,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. PC A sends a request to Server B. What IPv4 address is used in the destination field in the packet as the packet leaves PC A?",
+      "stored_answers": [
+        "192.168.12.16"
+      ],
+      "source_answers": [
+        "192.168.12.16"
+      ]
+    },
+    {
+      "id": "modules_14_16-40",
+      "number": 40,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "What does R1 use as the MAC address of the destination when constructing the frame that will go from R1 to Server B?",
+      "stored_answers": [
+        "If the destination MAC address that corresponds to the IPv4 address is not in the ARP cache, R1 sends an ARP request."
+      ],
+      "source_answers": [
+        "If the destination MAC address that corresponds to the IPv4 address is not in the ARP cache, R1 sends an ARP request."
+      ]
+    },
+    {
+      "id": "modules_14_16-41",
+      "number": 41,
+      "status": "verified_source_match",
+      "prompt_snippet": "What route would have the lowest administrative distance?",
+      "stored_answers": [
+        "a directly connected network"
+      ],
+      "source_answers": [
+        "a directly connected network"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-42",
+      "number": 42,
+      "status": "verified_source_match",
+      "prompt_snippet": "What characteristic completes the following statement? When an IPv6 static route is configured, as a backup route to a static route in the routing table, the \"distance\" command is ",
+      "stored_answers": [
+        "an administrative distance of 2."
+      ],
+      "source_answers": [
+        "an administrative distance of 2."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-43",
+      "number": 43,
+      "status": "verified_source_match",
+      "prompt_snippet": "A router has used the OSPF protocol to learn a route to the 172.16.32.0/19 network. Which command will implement a backup floating static route to this network?",
+      "stored_answers": [
+        "ip route 172.16.32.0 255.255.224.0 S0/0/0 200"
+      ],
+      "source_answers": [
+        "ip route 172.16.32.0 255.255.224.0 S0/0/0 200"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-44",
+      "number": 44,
+      "status": "verified_source_match",
+      "prompt_snippet": "Consider the following command: ip route 192.168.10.0 255.255.255.0 10.10.10.2 5 How would an administrator test this configuration?",
+      "stored_answers": [
+        "Manually shut down the router interface used as a primary route."
+      ],
+      "source_answers": [
+        "Manually shut down the router interface used as a primary route."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-45",
+      "number": 45,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. Which type of IPv6 static route is configured in the exhibit?",
+      "stored_answers": [
+        "recursive static route"
+      ],
+      "source_answers": [
+        "recursive static route"
+      ]
+    },
+    {
+      "id": "modules_14_16-46",
+      "number": 46,
+      "status": "verified_source_match",
+      "prompt_snippet": "What characteristic completes the following statement? When an IPv6 static route is configured, it is first necessary to configure ......",
+      "stored_answers": [
+        "the \"ipv6 unicast-routing\" command."
+      ],
+      "source_answers": [
+        "the \"ipv6 unicast-routing\" command."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-47",
+      "number": 47,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Gateway of last resort is not set. 172.18.109.0/26 is variously subnetted, 7 subnets, 3 masks O 172.18.109.0/26 [110/10] via 172.18.32.1, 00:00:24, Serial0/0/0 O 172.18.109.64/26 [",
+      "stored_answers": [
+        "Serial0/0/0"
+      ],
+      "source_answers": [
+        "Serial0/0/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-48",
+      "number": 48,
+      "status": "verified_source_match",
+      "prompt_snippet": "Refer to the exhibit. What will the router do with a packet that has a destination IP address of 192.168.12.227?",
+      "stored_answers": [
+        "Send the packet out the Serial0/0/0 interface."
+      ],
+      "source_answers": [
+        "Send the packet out the Serial0/0/0 interface."
+      ]
+    },
+    {
+      "id": "modules_14_16-49",
+      "number": 49,
+      "status": "verified_source_match",
+      "prompt_snippet": "Consider the following command: ip route 192.168.10.0 255.255.255.0 10.10.10.2 5 Which route would have to go down in order for this static route to appear in the routing table?",
+      "stored_answers": [
+        "a static route to the 192.168.10.0/24 network"
+      ],
+      "source_answers": [
+        "a static route to the 192.168.10.0/24 network"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-50",
+      "number": 50,
+      "status": "verified_source_match",
+      "prompt_snippet": "What are two advantages of static routing over dynamic routing? (Choose two.)",
+      "stored_answers": [
+        "Static routing is more secure because it does not advertise over the network.",
+        "Static routing uses fewer router resources than dynamic routing."
+      ],
+      "source_answers": [
+        "Static routing is more secure because it does not advertise over the network.",
+        "Static routing uses fewer router resources than dynamic routing."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-51",
+      "number": 51,
+      "status": "verified_source_match",
+      "prompt_snippet": "What characteristic completes the following statement? When an IPv6 static route is configured, it is possible that the same IPv6 link-local address is used for ...",
+      "stored_answers": [
+        "the next-hop address of two different adjacent routers."
+      ],
+      "source_answers": [
+        "the next-hop address of two different adjacent routers."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-52",
+      "number": 52,
+      "status": "verified_source_match",
+      "prompt_snippet": "A network administrator configures the interface fa0/0 on the router R1 with the command ip address 172.16.1.254 255.255.255.0. However, when the administrator issues the command s",
+      "stored_answers": [
+        "The interface fa0/0 has not been activated."
+      ],
+      "source_answers": [
+        "The interface fa0/0 has not been activated."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-53",
+      "number": 53,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. What command would be used to configure a static route on R1 so that traffic from both LANs can reach the 2001:db8:1:4::/64 remote network?",
+      "stored_answers": [
+        "ipv6 route 2001:db8:1:4::/64 2001:db8:1:3::2"
+      ],
+      "source_answers": [
+        "ipv6 route 2001:db8:1:4::/64 2001:db8:1:3::2"
+      ]
+    },
+    {
+      "id": "modules_14_16-54",
+      "number": 54,
+      "status": "verified_source_match",
+      "prompt_snippet": "Refer to the exhibit. What two commands will change the next-hop address for the 10.0.0.0/8 network from 172.16.40.2 to 192.168.1.2? (Choose two.)",
+      "stored_answers": [
+        "A(config)# ip route 10.0.0.0 255.0.0.0 192.168.1.2",
+        "A(config)# no ip route 10.0.0.0 255.0.0.0 172.16.40.2"
+      ],
+      "source_answers": [
+        "A(config)# ip route 10.0.0.0 255.0.0.0 192.168.1.2",
+        "A(config)# no ip route 10.0.0.0 255.0.0.0 172.16.40.2"
+      ]
+    },
+    {
+      "id": "modules_14_16-55",
+      "number": 55,
+      "status": "verified_source_match",
+      "prompt_snippet": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 192.168.139.244? Gateway of last resort is not set. 19",
+      "stored_answers": [
+        "GigabitEthernet0/1"
+      ],
+      "source_answers": [
+        "GigabitEthernet0/1"
+      ]
+    },
+    {
+      "id": "modules_14_16-56",
+      "number": 56,
+      "status": "verified_source_match",
+      "prompt_snippet": "What characteristic completes the following statement? When an IPv6 static route is configured, a fully-specified configuration should be used with ...",
+      "stored_answers": [
+        "a directly connected multiaccess network."
+      ],
+      "source_answers": [
+        "a directly connected multiaccess network."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-57",
+      "number": 57,
+      "status": "verified_source_match",
+      "prompt_snippet": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 192.168.71.52? Gateway of last resort is not set. 192.",
+      "stored_answers": [
+        "Serial0/0/0"
+      ],
+      "source_answers": [
+        "Serial0/0/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-58",
+      "number": 58,
+      "status": "verified_source_match",
+      "prompt_snippet": "What characteristic completes the following statement? When an IPv6 static route is configured, the installation of the route can be verified with ......",
+      "stored_answers": [
+        "the \"show ipv6 route static\" command."
+      ],
+      "source_answers": [
+        "the \"show ipv6 route static\" command."
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    },
+    {
+      "id": "modules_14_16-59",
+      "number": 59,
+      "status": "verified_source_match",
+      "prompt_snippet": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 10.55.99.78? Gateway of last resort is not set. 10.55.",
+      "stored_answers": [
+        "Serial0/0/1"
+      ],
+      "source_answers": [
+        "Serial0/0/1"
+      ]
+    },
+    {
+      "id": "modules_14_16-60",
+      "number": 60,
+      "status": "verified_source_match",
+      "prompt_snippet": "A network administrator configures the interface fa0/0 on the router R1 with the command ip address 172.16.1.254 255.255.255.0. However, when the administrator issues the command s",
+      "stored_answers": [
+        "The interface fa0/0 has not been activated."
+      ],
+      "source_answers": [
+        "The interface fa0/0 has not been activated."
+      ]
+    },
+    {
+      "id": "modules_14_16-61",
+      "number": 61,
+      "status": "source_match_image_dependent",
+      "prompt_snippet": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 10.3.86.2? Gateway of last resort is not set. 10.3.86.",
+      "stored_answers": [
+        "Serial0/0/0"
+      ],
+      "source_answers": [
+        "Serial0/0/0"
+      ]
+    },
+    {
+      "id": "modules_14_16-62",
+      "number": 62,
+      "status": "unresolved_matching_parser_missing",
+      "prompt_snippet": "Match the characteristic to the corresponding type of routing. (Not all options are used.) Place the options in the following order. static routing dynamic routing typically used o",
+      "stored_answers": [],
+      "source_answers": []
+    },
+    {
+      "id": "modules_14_16-63",
+      "number": 63,
+      "status": "verified_source_match",
+      "prompt_snippet": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.25.128.244? Gateway of last resort is not set. 172",
+      "stored_answers": [
+        "GigabitEthernet0/1"
+      ],
+      "source_answers": [
+        "GigabitEthernet0/1"
+      ]
+    },
+    {
+      "id": "modules_14_16-64",
+      "number": 64,
+      "status": "verified_source_match",
+      "prompt_snippet": "Ipv6 route 2001:0DB8::/32 2001:0DB8:3000::1 Which static route is configured here?",
+      "stored_answers": [
+        "Recursive static"
+      ],
+      "source_answers": [
+        "Recursive static"
+      ],
+      "technical_review": "consistent_with_CCNA_SRWE_routing_rules"
+    }
+  ],
+  "corrections": [],
+  "unresolved": [
+    {
+      "id": "modules_14_16-38",
+      "number": 38,
+      "reason": "Matching/ordering answer pairs absent from ITExamAnswers parser; requires live DOM or original exhibit."
+    },
+    {
+      "id": "modules_14_16-62",
+      "number": 62,
+      "reason": "Matching/ordering answer pairs absent from ITExamAnswers parser; requires live DOM or original exhibit."
+    }
+  ],
+  "summary": {
+    "source_answer_differences": 2,
+    "matching_unresolved": 2,
+    "high_confidence_corrections": 0,
+    "note": "All parsed answer keys exactly match live ITExamAnswers page. Image-dependent entries cannot be independently proven without exhibit images; no speculative changes proposed."
+  }
+}

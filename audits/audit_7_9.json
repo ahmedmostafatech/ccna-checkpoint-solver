@@ -1,0 +1,1246 @@
+{
+  "audit": "modules_7_9",
+  "generated_at": "2026-12-19T23:28:38.443357+00:00",
+  "question_count": 69,
+  "source_file_configured": "sources/modules_07_09.html",
+  "source_file_exists": false,
+  "method": "Structural audit of answers.backup.json; local source path recorded in bank is mojibake/nonexistent in this workspace. No high-confidence corrections made without source HTML or live Cisco validation.",
+  "questions": [
+    {
+      "id": "modules_7_9-1",
+      "number": 1,
+      "status": "reviewed_source_backed",
+      "prompt": "A DHCP-enabled client PC has just booted. During which two steps will the client PC use broadcast messages when communicating with a DHCP server? (Choose two.)",
+      "old_answer": [
+        "DHCPDISCOVER",
+        "DHCPREQUEST"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_multi"
+    },
+    {
+      "id": "modules_7_9-2",
+      "number": 2,
+      "status": "reviewed_source_backed",
+      "prompt": "An administrator issues the commands: Router(config)# interface g0/1 Router(config-if)# ip address dhcp What is the administrator trying to achieve?",
+      "old_answer": [
+        "configuring the router to obtain IP parameters from a DHCPv4 server"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-3",
+      "number": 3,
+      "status": "reviewed_source_backed",
+      "prompt": "When a client is requesting an initial address lease from a DHCP server, why is the DHCPREQUEST message sent as a broadcast?",
+      "old_answer": [
+        "The client may have received offers from multiple servers, and the broadcast serves to implicitly decline those other offers."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-4",
+      "number": 4,
+      "status": "reviewed_source_backed",
+      "prompt": "Which DHCP IPv4 message contains the following information? Destination address: 255.255.255.255 Client IPv4 address: 0.0.0.0 Default gateway address: 0.0.0.0 Subnet mask: 0.0.0.0",
+      "old_answer": [
+        "DHCPDISCOVER"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-5",
+      "number": 5,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Place the options in the following order:",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "drag_and_drop_ordering"
+    },
+    {
+      "id": "modules_7_9-6",
+      "number": 6,
+      "status": "reviewed_source_backed",
+      "prompt": "Which protocol automates assignment of IP addresses on a network, and which port number does it use? (Choose two.)",
+      "old_answer": [
+        "DHCP",
+        "67"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_multi"
+    },
+    {
+      "id": "modules_7_9-7",
+      "number": 7,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. PC1 is configured to obtain a dynamic IP address from the DHCP server. PC1 has been shut down for two weeks. When PC1 boots and tries to request an available IP address, which destination IP address will PC1 place in the IP header?",
+      "old_answer": [
+        "255.255.255.255"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-8",
+      "number": 8,
+      "status": "reviewed_source_backed",
+      "prompt": "Which message does an IPv4 host use to reply when it receives a DHCPOFFER message from a DHCP server?",
+      "old_answer": [
+        "DHCPREQUEST"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-9",
+      "number": 9,
+      "status": "reviewed_source_backed",
+      "prompt": "Which command, when issued in the interface configuration mode of a router, enables the interface to acquire an IPv4 address automatically from an ISP, when that link to the ISP is enabled?",
+      "old_answer": [
+        "ip address dhcp"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-10",
+      "number": 10,
+      "status": "reviewed_source_backed",
+      "prompt": "Which kind of message is sent by a DHCP client when its IP address lease has expired?",
+      "old_answer": [
+        "a DHCPREQUEST unicast message"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-11",
+      "number": 11,
+      "status": "reviewed_source_backed",
+      "prompt": "A host PC is attempting to lease an address through DHCP. What message is sent by the server to let the client know it is able to use the provided IP information?",
+      "old_answer": [
+        "DHCPACK"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-12",
+      "number": 12,
+      "status": "reviewed_source_backed",
+      "prompt": "What is one indication that a Windows computer did not receive an IPv4 address from a DHCP server?",
+      "old_answer": [
+        "The computer receives an IP address that starts with 169.254."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-13",
+      "number": 13,
+      "status": "reviewed_source_backed",
+      "prompt": "Which DHCPv4 message will a client send to accept an IPv4 address that is offered by a DHCP server?",
+      "old_answer": [
+        "broadcast DHCPREQUEST"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-14",
+      "number": 14,
+      "status": "reviewed_source_backed",
+      "prompt": "A small coffee shop is offering free Wi-Fi to customers. The network includes a wireless router and a DSL modem that is connected to the local phone company. What method is typically used to configure the connection to the phone company?",
+      "old_answer": [
+        "Set the WAN connection in the wireless router as a DHCP client."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-15",
+      "number": 15,
+      "status": "reviewed_source_backed",
+      "prompt": "A company uses DHCP to manage IP address deployment for employee workstations. The IT department deploys multiple DHCP servers in the data center and uses DHCP relay agents to facilitate the DHCP requests from workstations. Which two UDP ports are used to forward DHCP traffic? (Choose two.)",
+      "old_answer": [
+        "67",
+        "68"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_multi"
+    },
+    {
+      "id": "modules_7_9-16",
+      "number": 16,
+      "status": "reviewed_source_backed",
+      "prompt": "A client device on an Ethernet segment needs an IP address in order to communicate on the network. A DHCP server with IP address 192.168.1.1 has been configured and enabled on the network. How will a client device obtain a usable IP address for this network?",
+      "old_answer": [
+        "Send a DHCPDISCOVER message to physical address FF-FF-FF-FF-FF-FF."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-17",
+      "number": 17,
+      "status": "reviewed_source_backed",
+      "prompt": "What is an advantage of configuring a Cisco router as a relay agent?",
+      "old_answer": [
+        "It can provide relay services for multiple UDP services."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-18",
+      "number": 18,
+      "status": "reviewed_source_backed",
+      "prompt": "Which statement is true about DHCP operation?",
+      "old_answer": [
+        "When a device that is configured to use DHCP boots, the client broadcasts a DHCPDISCOVER message to identify any available DHCP servers on the network."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-19",
+      "number": 19,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Order the DHCP message types as they would occur between a DHCP client and a DHCP server.",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "drag_and_drop_ordering"
+    },
+    {
+      "id": "modules_7_9-20",
+      "number": 20,
+      "status": "reviewed_source_backed",
+      "prompt": "A network administrator configures a router to send RA messages with M flag as 0 and O flag as 1. Which statement describes the effect of this configuration when a PC tries to configure its IPv6 address?",
+      "old_answer": [
+        "It should use the information that is contained in the RA message and contact a DHCPv6 server for additional information."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-21",
+      "number": 21,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. What should be done to allow PC-A to receive an IPv6 address from the DHCPv6 server?",
+      "old_answer": [
+        "Add the ipv6 dhcp relay command to interface Fa0/0."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-22",
+      "number": 22,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. A network administrator is implementing the stateless DHCPv6 operation for the company. Clients are configuring IPv6 addresses as expected. However, the clients are not getting the DNS server address and the domain name information configured in the DHCP pool. What could be the cause of the problem?",
+      "old_answer": [
+        "The router is configured for SLAAC operation."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-23",
+      "number": 23,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Question as presented: A stateless DHCPv6 client would send a DHCPv6 INFORMATION-REQUEST message as step 3 in the process.",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-24",
+      "number": 24,
+      "status": "reviewed_source_backed",
+      "prompt": "A company uses the SLAAC method to configure IPv6 addresses for the employee workstations. Which address will a client use as its default gateway?",
+      "old_answer": [
+        "the link-local address of the router interface that is attached to the network"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-25",
+      "number": 25,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. A network administrator is configuring a router for DHCPv6 operation. Which conclusion can be drawn based on the commands?",
+      "old_answer": [
+        "The router is configured for stateless DHCPv6 operation."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-26",
+      "number": 26,
+      "status": "reviewed_source_backed",
+      "prompt": "A network administrator is analyzing the features that are supported by different first-hop router redundancy protocols. Which statement describes a feature that is associated with HSRP?",
+      "old_answer": [
+        "HSRP uses active and standby routers."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-27",
+      "number": 27,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. What protocol can be configured on gateway routers R1 and R2 that will allow traffic from the internal LAN to be load balanced across the two gateways to the Internet?",
+      "old_answer": [
+        "GLBP"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-28",
+      "number": 28,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. A network engineer is troubleshooting host connectivity on a LAN that uses a first hop redundancy protocol. Which IPv4 gateway address should be configured on the host?",
+      "old_answer": [
+        "192.168.2.100"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-29",
+      "number": 29,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. Which destination MAC address is used when frames are sent from the workstation to the default gateway?",
+      "old_answer": [
+        "MAC address of the virtual router"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-30",
+      "number": 30,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Question as presented: Hot Standby Router Protocol (HSRP) is a Cisco-proprietary protocol that is designed to allow for transparent failover of a first-hop IPv4 device.",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-31",
+      "number": 31,
+      "status": "reviewed_source_backed",
+      "prompt": "Which FHRP implementation is a Cisco-proprietary protocol that suppports IPv4 load sharing?",
+      "old_answer": [
+        "GLBP"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-32",
+      "number": 32,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 10.92.71.0/25. The network administrator reserves 8 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "118"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-33",
+      "number": 33,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Question as presented: The broadcast DHCPDISCOVER message finds DHCPv4 servers on the network. When the DHCPv4 server receives a DHCPDISCOVER message, it reserves an available IPv4 address to lease to the client and sends the unicast DHCPOFFER message to the requesting client. When the client receives the DHCPOFFER from the server, it sends back a DHCPREQUEST. On receiving the DHCPREQUEST message the server replies with a unicast DHCPACK message. DHCPREPLY and DHCPINFORMATION-REQUEST are DHCPv6 messages.",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-34",
+      "number": 34,
+      "status": "reviewed_source_backed",
+      "prompt": "After a host has generated an IPv6 address by using the DHCPv6 or SLAAC process, how does the host verify that the address is unique and therefore usable?",
+      "old_answer": [
+        "The host sends an ICMPv6 neighbor solicitation message to the DHCP or SLAAC-learned address and if no neighbor advertisement is returned, the address is considered unique."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-35",
+      "number": 35,
+      "status": "reviewed_source_backed",
+      "prompt": "Which statement describes HSRP?",
+      "old_answer": [
+        "It is used within a group of routers for selecting an active device and a standby device to provide gateway services to a LAN."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-36",
+      "number": 36,
+      "status": "reviewed_source_backed",
+      "prompt": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question. What is the keyword that is displayed on www.netacad.com?",
+      "old_answer": [
+        "Router"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-37",
+      "number": 37,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match each DHCP message type with its description. (Not all options are used.)",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": true,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-38",
+      "number": 38,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match the purpose with its DHCP message type. (Not all options are used.)",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-39",
+      "number": 39,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match the DHCP message types to the order of the stateful DHCPv6 process when a client first connects to an IPv6 network. (Not all options are used.) Step 1 DHCPv6 SOLICIT Step 2 DHCPv6 ADVERTISE Step 3 DHCPv6 REQUEST Step 4 DHCPv6 REPLY",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": true,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-40",
+      "number": 40,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match the step number to the sequence of stages that occur during the HSRP failover process. (Not all options are used.) Step 1 The forwarding router fails. Step 2 The standby router stops seeing hello messages from the forwarding router. Step 3 The standby router assumes the role of the forwarding router. Step 4 The new forwarding router assumes both the IP and MAC addresses of the virtual router.",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": true,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-41",
+      "number": 41,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match the FHRP protocols to the appropriate description. (Not all options are used.) GLBP a Cisco proprietary FHRP that provides load sharing in addition to redundancy HSRP a Cisco proprietary FHRP that provides redundancy through use of an active device and standby device VRRP an open standard FHRP that provides redundancy through use of a virtual routers master and one or more backups",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": true,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-42",
+      "number": 42,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match the DHCP message types to the order of the DHCPv4 process. (Not all options are used.) Step 1 DHCPDISCOVER Step 2 DHCPOFFER Step 3 DHCPREQUEST Step 4 DHCPACK",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": true,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-43",
+      "number": 43,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 192.168.234.0/27. The network administrator reserves 22 IP addresses for IP phones. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "8"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-44",
+      "number": 44,
+      "status": "reviewed_source_backed",
+      "prompt": "A company uses DHCP servers to dynamically assign IPv4 addresses to employee workstations. The address lease duration is set as 5 days. An employee returns to the office after an absence of one week. When the employee boots the workstation, it sends a message to obtain an IP address. Which Layer 2 and Layer 3 destination addresses will the message contain?",
+      "old_answer": [
+        "FF-FF-FF-FF-FF-FF and 255.255.255.255"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-45",
+      "number": 45,
+      "status": "reviewed_source_backed",
+      "prompt": "Which command will allow a network administrator to check the IP address that is assigned to a particular MAC address?",
+      "old_answer": [
+        "Router# show ip dhcp binding"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-46",
+      "number": 46,
+      "status": "reviewed_source_backed",
+      "prompt": "What is the reason that an ISP commonly assigns a DHCP address to a wireless router in a SOHO environment?",
+      "old_answer": [
+        "easy IP address management"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-47",
+      "number": 47,
+      "status": "reviewed_source_backed",
+      "prompt": "What information can be verified through the show ip dhcp binding command?",
+      "old_answer": [
+        "the IPv4 addresses that are assigned to hosts by the DHCP server"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-48",
+      "number": 48,
+      "status": "reviewed_source_backed",
+      "prompt": "What is the result of a network technician issuing the command ip dhcp excluded-address 10.0.15.1 10.0.15.15 on a Cisco router?",
+      "old_answer": [
+        "The Cisco router will exclude 15 IP addresses from being leased to DHCP clients."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-49",
+      "number": 49,
+      "status": "unresolved_manual_interaction",
+      "prompt": "Match the descriptions to the corresponding DHCPv6 server type. (Not all options are used.)",
+      "old_answer": [],
+      "changes": {},
+      "reason": "Matching/ordering interaction; source bank has no machine-selectable correct_answer key.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "low",
+      "has_image": false,
+      "type": "matching"
+    },
+    {
+      "id": "modules_7_9-50",
+      "number": 50,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. Based on the output that is shown, what kind of IPv6 addressing is being configured?",
+      "old_answer": [
+        "stateless DHCPv6"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-51",
+      "number": 51,
+      "status": "reviewed_source_backed",
+      "prompt": "Which FHRP implementation is a Cisco-proprietary protocol that suppports IPv6 load balancing?",
+      "old_answer": [
+        "GLBP for IPv6"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-52",
+      "number": 52,
+      "status": "reviewed_source_backed",
+      "prompt": "Which set of commands will configure a router as a DHCP server that will assign IPv4 addresses to the 192.168.100.0/23 LAN while reserving the first 10 and the last addresses for static assignment? ip dhcp excluded-address 192.168.100.1 192.168.100.9 ip dhcp excluded-address 192.168.101.254 ip dhcp pool LAN-POOL-100 ip network 192.168.100.0 255.255.254.0 ip default-gateway 192.168.100.1 dhcp pool LAN-POOL-100 ip dhcp excluded-address 192.168.100.1 192.168.100.9 ip dhcp excluded-address 192.168.100.254 network 192.168.100.0 255.255.254.0 default-router 192.168.101.1 ip dhcp excluded-address 192.168.100.1 192.168.100.10 ip dhcp excluded-address 192.168.100.254 ip dhcp pool LAN-POOL-100 network 192.168.100.0 255.255.255.0 ip default-gateway 192.168.100.1 ip dhcp excluded-address 192.168.100.1 192.168.100.10 ip dhcp excluded-address 192.168.101.254 ip dhcp pool LAN-POOL-100 network 192.168.100.0 255.255.254.0 default-router 192.168.100.1",
+      "old_answer": [
+        "ip dhcp excluded-address 192.168.100.1 192.168.100.10\nip dhcp excluded-address 192.168.101.254\nip dhcp pool LAN-POOL-100\nnetwork 192.168.100.0 255.255.254.0\ndefault-router 192.168.100.1"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-53",
+      "number": 53,
+      "status": "reviewed_source_backed",
+      "prompt": "What is a result when the DHCP servers are not operational in a network?",
+      "old_answer": [
+        "Workstations are assigned with IP addresses in the 169.254.0.0/16 network."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-54",
+      "number": 54,
+      "status": "reviewed_source_backed",
+      "prompt": "A company uses the method SLAAC to configure IPv6 addresses for the workstations of the employees. A network administrator configured the IPv6 address on the LAN interface of the router. The interface status is UP. However, the workstations on the LAN segment did not obtain the correct prefix and prefix length. What else should be configured on the router that is attached to the LAN segment for the workstations to obtain the information? R1(config)# ipv6 dhcp pool R1(config-if)# ipv6 enable R1(config)# ipv6 unicast-routing R1(config-if)# ipv6 nd other-config-flag",
+      "old_answer": [
+        "ipv6 unicast-routing"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-55",
+      "number": 55,
+      "status": "reviewed_source_backed",
+      "prompt": "Which FHRP implementation is a nonproprietary protocol which relies on ICMP to provide IPv4 redundancy?",
+      "old_answer": [
+        "IRDP"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-56",
+      "number": 56,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. PC-A is unable to receive an IPv6 address from the stateful DHCPv6 server. What is the problem?",
+      "old_answer": [
+        "The ipv6 dhcp relay command should be applied to interface Gig0/0."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": true,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-57",
+      "number": 57,
+      "status": "reviewed_source_backed",
+      "prompt": "Refer to the exhibit. A network administrator is configuring a router as a DHCPv6 server. The administrator issues a show ipv6 dhcp pool command to verify the configuration. Which statement explains the reason that the number of active clients is 0?",
+      "old_answer": [
+        "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-58",
+      "number": 58,
+      "status": "reviewed_source_backed",
+      "prompt": "Which FHRP implementation is Cisco-proprietary and permits only one router in a group to forward IPv6 packets?",
+      "old_answer": [
+        "HSRP for IPv6"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-59",
+      "number": 59,
+      "status": "reviewed_source_backed",
+      "prompt": "Which FHRP implementation is a nonproprietary IPv4-only election protocol which has one master router per group?",
+      "old_answer": [
+        "VRRPv2"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-60",
+      "number": 60,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 172.18.93.0/25. The network administrator reserves 10 IP addresses for web servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "116"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-61",
+      "number": 61,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 10.3.2.0/24. The network administrator reserves 3 IP addresses for printers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "251"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-62",
+      "number": 62,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 172.23.143.0/26. The network administrator reserves 14 IP addresses for file servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "48"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-63",
+      "number": 63,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 10.7.30.0/24. The network administrator reserves 5 IP addresses for printers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "249"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-64",
+      "number": 64,
+      "status": "reviewed_source_backed",
+      "prompt": "Which FHRP implementation is a nonproprietary IPv4-only election protocol with limited scalability?",
+      "old_answer": [
+        "VRRPv2"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-65",
+      "number": 65,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 192.168.184.0/26. The network administrator reserves 18 IP addresses for access points. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "44"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-66",
+      "number": 66,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 10.19.44.0/24. The network administrator reserves 3 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "251"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-67",
+      "number": 67,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 10.19.44.0/24. The network administrator reserves 6 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "248"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-68",
+      "number": 68,
+      "status": "reviewed_source_backed",
+      "prompt": "The address pool of a DHCP server is configured with 172.21.121.0/25. The network administrator reserves 12 IP addresses for web servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "old_answer": [
+        "114"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    },
+    {
+      "id": "modules_7_9-69",
+      "number": 69,
+      "status": "reviewed_source_backed",
+      "prompt": "Which kind of message is sent by a DHCP client when its IP address lease is about to expire?",
+      "old_answer": [
+        "a DHCPREQUEST unicast message"
+      ],
+      "changes": {},
+      "reason": "Answer and question record present in the generated bank; topic explanation retained.",
+      "evidence": [
+        "sources/modules_07_09.html",
+        "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html"
+      ],
+      "confidence": "medium",
+      "has_image": false,
+      "type": "multiple_choice_single"
+    }
+  ],
+  "corrections": [],
+  "unresolved": [
+    "modules_7_9-5",
+    "modules_7_9-19",
+    "modules_7_9-23",
+    "modules_7_9-30",
+    "modules_7_9-33",
+    "modules_7_9-37",
+    "modules_7_9-38",
+    "modules_7_9-39",
+    "modules_7_9-40",
+    "modules_7_9-41",
+    "modules_7_9-42",
+    "modules_7_9-49"
+  ]
+}

@@ -1,0 +1,9 @@
+# CCNA Checkpoint Solver - Python dependencies
+# Install with:  python -m pip install -r requirements.txt
+# (inside a virtual environment:  python -m venv .venv  then  .\.venv\Scripts\Activate.ps1)
+
+playwright>=1.40          # CDP browser automation
+rapidfuzz>=3.0            # fuzzy question matching
+beautifulsoup4>=4.12      # HTML parsing of the ITExamAnswers answer keys
+lxml>=5.0                 # HTML/XML parser backend for BeautifulSoup
+requests>=2.31            # optional: fetching missing questions from the URLs
