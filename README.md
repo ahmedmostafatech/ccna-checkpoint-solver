@@ -97,6 +97,18 @@ The `C:\temp\chrome_debug` profile is only for this debugging session. It is exc
 
 ![Chrome CDP launch and version check](docs/images/terminal-cdp.svg)
 
+## Desktop GUI
+
+Launch the dark CustomTkinter interface after installing requirements:
+
+```powershell
+.\.venv\Scripts\python.exe gui.py
+```
+
+Use **Setup Environment** to install requirements and Playwright Chromium, **Open Chrome (Port 9222)** to launch NetAcad, and **Start / Stop Solver** to control the solver with live highlighted logs. The status row shows the environment, Chrome connection, and answer-bank count. **Open unmatched.json** opens the manual review list.
+
+Build the Windows onedir application with `.\build_exe.ps1`. Launch `dist\CCNA Checkpoint Solver\CCNA Checkpoint Solver.exe` and keep its entire folder together, including the bundled `solver` folder. Python is not required to launch the packaged application.
+
 ## Run the solver
 
 With Chrome still open on the Checkpoint Exam:
