@@ -1,12 +1,22 @@
-"""Render SVGs and check text bounds without viewing images."""
+"""Render SVGs to PNG and check text bounds with Playwright Chromium or Chrome."""
+import os
+import shutil
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent / "images"
 
 def main():
+    candidates = (
+        shutil.which("chrome.exe"),
+        os.path.expandvars(r"%ProgramFiles%\Google\Chrome\Application\chrome.exe"),
+        os.path.expandvars(r"%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe"),
+        os.path.expandvars(r"%LocalAppData%\Google\Chrome\Application\chrome.exe"),
+    )
+    chrome = next((path for path in candidates if path and Path(path).is_file()), None)
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(headless=True)
+        browser = playwright.chromium.launch(
+            headless=True, executable_path=chrome if chrome else None)
         page = browser.new_page(viewport={"width": 1600, "height": 900})
         for svg in sorted(ROOT.glob("*.svg")):
             page.goto(svg.as_uri(), wait_until="load")

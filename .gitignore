@@ -6,6 +6,7 @@ __pycache__/
 *.py[cod]
 
 # Runtime output and local backups
+runtime/
 *.log
 unmatched.json
 runtime/*.json
